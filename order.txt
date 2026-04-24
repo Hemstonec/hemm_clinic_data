@@ -1,0 +1,91 @@
+order_id,patient_id,ordering_physician,test_panel,priority,order_date,fasting_hours,department
+ORD0001,P001,Dr. Smith,Complete Metabolic Panel,routine,2024-10-01,8,Internal Medicine
+ORD0002,P002,Dr. Jones,Complete Blood Count,urgent,2024-10-02,10,Cardiology
+ORD0003,P003,Dr. Williams,Lipid Panel,stat,2024-10-03,12,Endocrinology
+ORD0004,P004,Dr. Brown,Renal Panel,routine,2024-10-04,9,Nephrology
+ORD0005,P005,Dr. Davis,Thyroid Panel,urgent,2024-10-05,11,Endocrinology
+ORD0006,P006,Dr. Miller,Complete Metabolic Panel,routine,2024-10-06,8,Internal Medicine
+ORD0007,P007,Dr. Wilson,Complete Blood Count,stat,2024-10-07,10,Oncology
+ORD0008,P008,Dr. Moore,Lipid Panel,routine,2024-10-08,12,Cardiology
+ORD0009,P009,Dr. Taylor,Renal Panel,urgent,2024-10-09,9,Nephrology
+ORD0010,P010,Dr. Anderson,Thyroid Panel,routine,2024-10-10,11,Endocrinology
+ORD0011,P011,Dr. Thomas,Complete Metabolic Panel,stat,2024-10-11,8,Internal Medicine
+ORD0012,P012,Dr. Jackson,Complete Blood Count,routine,2024-10-12,10,Oncology
+ORD0013,P013,Dr. White,Lipid Panel,urgent,2024-10-13,-5,Cardiology
+ORD0014,P014,Dr. Harris,Renal Panel,routine,2024-10-14,9,Nephrology
+ORD0015,P015,Dr. Martin,Thyroid Panel,stat,2024-10-15,11,Endocrinology
+ORD0016,P016,Dr. Thompson,Complete Metabolic Panel,urgent,2024-10-16,8,Internal Medicine
+ORD0017,P017,Dr. Martinez,Complete Blood Count,routine,2024-10-17,10,Oncology
+ORD0018,P018,Dr. Robinson,Lipid Panel,stat,2024-10-18,90,Cardiology
+ORD0019,P019,Dr. Clark,Renal Panel,urgent,2024-10-19,9,Nephrology
+ORD0020,P020,Dr. Rodriguez,Thyroid Panel,routine,2024-10-20,11,Endocrinology
+ORD0021,P021,Dr. Lewis,Complete Metabolic Panel,stat,2024-10-21,8,Internal Medicine
+ORD0022,P022,Dr. Lee,Complete Blood Count,urgent,,10,Oncology
+ORD0023,P023,Dr. Walker,Lipid Panel,routine,2024-10-23,12,Cardiology
+ORD0024,P024,Dr. Hall,Renal Panel,stat,2024-10-24,9,Nephrology
+ORD0025,P025,Dr. Young,Thyroid Panel,urgent,2024-10-25,11,Endocrinology
+ORD0026,P026,Dr. King,Complete Metabolic Panel,routine,2024-10-26,8,Internal Medicine
+ORD0027,P027,Dr. Wright,Complete Blood Count,stat,2024-10-27,10,Oncology
+ORD0028,P028,Dr. Lopez,Lipid Panel,urgent,2024-10-28,12,Cardiology
+ORD0029,P029,Dr. Hill,Renal Panel,routine,2024-10-29,9,Nephrology
+ORD0030,P030,Dr. Scott,Thyroid Panel,stat,2024-10-30,11,Endocrinology
+ORD0031,P031,Dr. Green,Complete Metabolic Panel,urgent,2024-10-31,8,Internal Medicine
+ORD0032,P032,Dr. Adams,Complete Blood Count,routine,2024-11-01,10,Oncology
+ORD0033,P033,Dr. Baker,Lipid Panel,stat,2024-11-02,12,Cardiology
+ORD0034,P034,Dr. Gonzalez,Renal Panel,urgent,2024-11-03,9,Nephrology
+ORD0035,P035,Dr. Nelson,Thyroid Panel,routine,2024-11-04,11,Endocrinology
+ORD0036,P036,Dr. Carter,Complete Metabolic Panel,stat,2024-11-05,8,Internal Medicine
+ORD0037,P037,Dr. Mitchell,Complete Blood Count,urgent,2024-11-06,10,Oncology
+ORD0038,P038,Dr. Perez,Lipid Panel,routine,2024-11-07,12,Cardiology
+ORD0039,P039,Dr. Roberts,Renal Panel,stat,2024-11-08,9,Nephrology
+ORD0040,P040,Dr. Phillips,Thyroid Panel,urgent,2024-11-09,11,Endocrinology
+ORD0041,P041,Dr. Campbell,Complete Metabolic Panel,routine,2024-11-10,8,Internal Medicine
+ORD0042,P042,Dr. Parker,Complete Blood Count,stat,2024-11-11,10,Oncology
+ORD0043,P043,Dr. Evans,Lipid Panel,urgent,2024-11-12,12,Cardiology
+ORD0044,P044,Dr. Edwards,Renal Panel,routine,2024-11-13,9,Nephrology
+ORD0045,P045,Dr. Collins,Thyroid Panel,stat,2024-11-14,11,Endocrinology
+ORD0046,P046,Dr. Stewart,Complete Metabolic Panel,urgent,2024-11-15,8,Internal Medicine
+ORD0047,P047,Dr. Smith,Complete Blood Count,routine,2024-11-16,10,Oncology
+ORD0048,P048,Dr. Jones,Lipid Panel,stat,2024-11-17,12,Cardiology
+ORD0049,P049,Dr. Williams,Renal Panel,urgent,2024-11-18,9,Nephrology
+ORD0050,P050,Dr. Brown,Thyroid Panel,routine,2024-11-19,11,Endocrinology
+ORD0051,P051,Dr. Davis,Complete Metabolic Panel,stat,2024-11-20,8,Internal Medicine
+ORD0052,P001,Dr. Miller,Complete Blood Count,urgent,2024-11-21,10,Oncology
+ORD0053,P002,Dr. Wilson,Lipid Panel,routine,2024-11-22,12,Cardiology
+ORD0054,P003,Dr. Moore,Renal Panel,stat,2024-11-23,9,Nephrology
+ORD0055,P004,Dr. Taylor,Thyroid Panel,urgent,2024-11-24,11,Endocrinology
+ORD0056,P005,Dr. Anderson,Complete Metabolic Panel,routine,2024-11-25,8,Internal Medicine
+ORD0057,P006,Dr. Thomas,Complete Blood Count,stat,2024-11-26,10,Oncology
+ORD0058,P007,Dr. Jackson,Lipid Panel,urgent,2024-11-27,12,Cardiology
+ORD0059,P008,Dr. White,Renal Panel,routine,2024-11-28,9,Nephrology
+ORD0060,P009,Dr. Harris,Thyroid Panel,stat,2024-11-29,11,Endocrinology
+ORD0061,P010,Dr. Martin,Complete Metabolic Panel,urgent,2024-11-30,8,Internal Medicine
+ORD0062,P011,Dr. Thompson,Complete Blood Count,routine,2024-12-01,10,Oncology
+ORD0063,P012,Dr. Martinez,Lipid Panel,stat,2024-12-02,12,Cardiology
+ORD0064,P013,Dr. Robinson,Renal Panel,urgent,2024-12-03,9,Nephrology
+ORD0065,P014,Dr. Clark,Thyroid Panel,routine,2024-12-04,11,Endocrinology
+ORD0066,P015,Dr. Rodriguez,Complete Metabolic Panel,stat,2024-12-05,8,Internal Medicine
+ORD0067,P016,Dr. Lewis,Complete Blood Count,urgent,2024-12-06,10,Oncology
+ORD0068,P017,Dr. Lee,Lipid Panel,routine,2024-12-07,12,Cardiology
+ORD0069,P018,Dr. Walker,Renal Panel,stat,2024-12-08,9,Nephrology
+ORD0070,P019,Dr. Hall,Thyroid Panel,urgent,2024-12-09,11,Endocrinology
+ORD0071,P020,Dr. Young,Complete Metabolic Panel,routine,2024-12-10,8,Internal Medicine
+ORD0072,P021,Dr. King,Complete Blood Count,stat,2024-12-11,10,Oncology
+ORD0073,P022,Dr. Wright,Lipid Panel,urgent,2024-12-12,12,Cardiology
+ORD0074,P023,Dr. Lopez,Renal Panel,routine,2024-12-13,9,Nephrology
+ORD0075,P024,Dr. Hill,Thyroid Panel,stat,2024-12-14,11,Endocrinology
+ORD0076,P025,Dr. Scott,Complete Metabolic Panel,urgent,2024-12-15,8,Internal Medicine
+ORD0077,P026,Dr. Green,Complete Blood Count,routine,2024-12-16,10,Oncology
+ORD0078,P027,Dr. Adams,Lipid Panel,stat,2024-12-17,12,Cardiology
+ORD0079,P028,Dr. Baker,Renal Panel,urgent,2024-12-18,9,Nephrology
+ORD0080,P029,Dr. Gonzalez,Thyroid Panel,routine,2024-12-19,11,Endocrinology
+ORD0081,P030,Dr. Nelson,Complete Metabolic Panel,stat,2024-12-20,8,Internal Medicine
+ORD0082,P031,Dr. Carter,Complete Blood Count,urgent,2024-12-21,10,Oncology
+ORD0083,P032,Dr. Mitchell,Lipid Panel,routine,2024-12-22,12,Cardiology
+ORD0084,P033,Dr. Perez,Renal Panel,stat,2024-12-23,9,Nephrology
+ORD0085,P034,Dr. Roberts,Thyroid Panel,urgent,2024-12-24,11,Endocrinology
+ORD0086,P035,Dr. Phillips,Complete Metabolic Panel,routine,2024-12-25,8,Internal Medicine
+ORD0087,P036,Dr. Campbell,Complete Blood Count,stat,2024-12-26,10,Oncology
+ORD0088,P037,Dr. Parker,Lipid Panel,urgent,2024-12-27,12,Cardiology
+ORD0089,P038,Dr. Evans,Renal Panel,routine,2024-12-28,9,Nephrology
+ORD0090,P039,Dr. Edwards,Thyroid Panel,stat,2024-12-29,11,Endocrinology
